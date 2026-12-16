@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Der Spiegel Article API](#der-spiegel-article-api) | `/v2/spiegel/article` | 1 | Read one Der Spiegel story |
-| [Der Spiegel Search API](#der-spiegel-search-api) | `/v2/spiegel/search` | 1 | List Der Spiegel stories from the front page, a section URL, or a keyword. |
+| [Der Spiegel Article API](#der-spiegel-article-api) | `/v2/spiegel/article` | 100 | Read one Der Spiegel story |
+| [Der Spiegel Search API](#der-spiegel-search-api) | `/v2/spiegel/search` | 100 | List Der Spiegel stories from the front page, a section URL, or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Der Spiegel story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/spiegel/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/spiegel/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -154,7 +154,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Der Spiegel stories from the front page, a section URL, or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/spiegel/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/spiegel/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -308,7 +308,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/spiegel/article` **1**, `/v2/spiegel/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/spiegel/article` **100**, `/v2/spiegel/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Der Spiegel API return?
 
